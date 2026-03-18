@@ -79,5 +79,5 @@ Desktop.ini
 # opencode
 .opencode/
 
-# uv lock (uncomment if you don't commit lock files)
-uv.lock
+# uv lock
+# uv.lock
